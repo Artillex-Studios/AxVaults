@@ -16,7 +16,7 @@ import java.util.UUID;
 public class PlayerVaultsXConverter {
 
     public void run() {
-        final File path = new File(Bukkit.getWorldContainer(), "plugins/PlayerVaults/newvaults");
+        File path = new File("plugins/PlayerVaults/newvaults");
         if (path.exists()) {
             int vaults = 0;
             int players = 0;
